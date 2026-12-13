@@ -6,6 +6,10 @@ This is a focused new edition, not a feature-for-feature port of the Java app:
 it uses presets instead of evaluating custom equations, and does not include
 the original's effects, random backgrounds, or raster export.
 
+The studio fits the available screen height. On phones, the preview stays above
+an independently scrolling controls panel, so you can watch the heart while
+adjusting its shape, smoothness, and colors. In landscape they sit side by side.
+
 ## Get it running
 
 Install [Gleam](https://gleam.run/getting-started/installing/) and Node.js
@@ -55,3 +59,11 @@ Gleam module using Node's built-in test runner.
 The parameter ranges and equations come from the original Java edition.
 The curve is sampled at regular intervals and closed with an SVG path; its
 vertical coordinate is inverted because SVG's y-axis points down.
+
+## Publishing as a static site
+
+After `gleam build`, publish `index.html`, `web/`, and the compiled JavaScript
+files while preserving their paths. In particular,
+`build/dev/javascript/prelude.mjs` is required by the generated runtime in
+`build/dev/javascript/heart_studio/`; copying only that directory will leave
+the preview empty.
