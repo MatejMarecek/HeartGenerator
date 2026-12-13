@@ -1,0 +1,7 @@
+name = "heart_studio"
+version = "1.0.0"
+target = "javascript"
+description = "A little parametric heart studio, written in Gleam."
+licences = ["Apache-2.0"]
+
+[dependencies]
