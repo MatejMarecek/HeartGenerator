@@ -6,6 +6,10 @@ This is a focused new edition, not a feature-for-feature port of the Java app:
 it uses presets instead of evaluating custom equations, and does not include
 the original's effects, random backgrounds, or raster export.
 
+The studio fits the available screen height. On phones, the preview stays above
+an independently scrolling controls panel, so you can watch the heart while
+adjusting its shape, smoothness, and colors. In landscape they sit side by side.
+
 ## Get it running
 
 Install [Gleam](https://gleam.run/getting-started/installing/) and Node.js
