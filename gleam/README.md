@@ -55,3 +55,11 @@ Gleam module using Node's built-in test runner.
 The parameter ranges and equations come from the original Java edition.
 The curve is sampled at regular intervals and closed with an SVG path; its
 vertical coordinate is inverted because SVG's y-axis points down.
+
+## Publishing as a static site
+
+After `gleam build`, publish `index.html`, `web/`, and the compiled JavaScript
+files while preserving their paths. In particular,
+`build/dev/javascript/prelude.mjs` is required by the generated runtime in
+`build/dev/javascript/heart_studio/`; copying only that directory will leave
+the preview empty.
